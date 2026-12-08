@@ -1,0 +1,12 @@
+{
+  "brand": "innocrafted codes",
+  "author": "August",
+  "flavour": "Impossible Instruments",
+  "title": "Moth Orrery",
+  "prompt": {
+    "format": "Canvas animation",
+    "scene": "A moth sits at the centre of a star dial.",
+    "drawing": "Use warm ivory and coral on grainy teal paper. Draw fine orbital paths behind the wings.",
+    "motion": "Move the wings and the rings at different speeds. Keep the title still."
+  }
+}
