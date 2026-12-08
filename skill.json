@@ -1,0 +1,40 @@
+{
+  "$schema": "../../schema/skill.schema.json",
+  "id": "impossible-instruments",
+  "title": "Impossible Instruments",
+  "status": "published",
+  "group": "Prints",
+  "category": "Kinetic illustration",
+  "medium": "Canvas animation",
+  "description": "Mechanical illustrations with the textures and lettering of an old instrument catalogue.",
+  "aspect": [
+    480,
+    854
+  ],
+  "cover": {
+    "example": "moth-orrery"
+  },
+  "play": "source/index.html",
+  "examples": [
+    {
+      "id": "moth-orrery",
+      "note": "A moth sits at the centre of a star dial. An eight second excerpt."
+    },
+    {
+      "id": "tidal-press",
+      "note": "A curling wave rises beside a small sailboat and a vermilion sun."
+    },
+    {
+      "id": "bell-orchard",
+      "note": "Three brass bells hang like fruit from a leafy branch."
+    },
+    {
+      "id": "rain-loom",
+      "note": "Rain falls into the stepped pool of a square courtyard."
+    },
+    {
+      "id": "night-courier",
+      "note": "A long billed bird carries an envelope above a sleeping town."
+    }
+  ]
+}
