@@ -18,23 +18,28 @@
   "examples": [
     {
       "id": "moth-orrery",
-      "note": "A moth sits at the centre of a star dial. An eight second excerpt."
+      "note": "A moth sits at the centre of a star dial. An eight second excerpt.",
+      "play": "#moth-orrery"
     },
     {
       "id": "tidal-press",
-      "note": "A curling wave rises beside a small sailboat and a vermilion sun."
+      "note": "A curling wave rises beside a small sailboat and a vermilion sun.",
+      "play": "#tidal-press"
     },
     {
       "id": "bell-orchard",
-      "note": "Three brass bells hang like fruit from a leafy branch."
+      "note": "Three brass bells hang like fruit from a leafy branch.",
+      "play": "#bell-orchard"
     },
     {
       "id": "rain-loom",
-      "note": "Rain falls into the stepped pool of a square courtyard."
+      "note": "Rain falls into the stepped pool of a square courtyard.",
+      "play": "#rain-loom"
     },
     {
       "id": "night-courier",
-      "note": "A long billed bird carries an envelope above a sleeping town."
+      "note": "A long billed bird carries an envelope above a sleeping town.",
+      "play": "#night-courier"
     }
   ]
 }
