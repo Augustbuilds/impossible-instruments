@@ -39,7 +39,7 @@ Draw interactive mechanical illustrations that look like plates from an engraved
 | Catalogue list | Jump to any plate |
 | `#<plate>` in the URL | Open a plate directly |
 
-To render any example to a video on your own machine, use [innocrafted-render](https://github.com/Augustian24/innocrafted-render): `node render.mjs ../impossible-instruments --list`.
+To render any example to a video on your own machine, use [innocrafted-render](https://github.com/Augustbuilds/innocrafted-render): `node render.mjs ../impossible-instruments --list`.
 
 ## Use the skill
 
